@@ -1,0 +1,11 @@
+import pandas as pd
+
+score = {
+    'Name1': 'almas',
+    'Name2': 'alifha',
+    'Name3': 'asiyefa'
+}
+
+df = pd.Series(score)
+print(df)
+
